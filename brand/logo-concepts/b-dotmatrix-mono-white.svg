@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" role="img" aria-label="TSM Industrial Coding and Marking, dot matrix monogram lockup, one colour white for dark backgrounds">
+  <title>TSM — Dot-Matrix Monogram — horizontal lockup, mono white (for dark backgrounds)</title>
+  <circle cx="67" cy="49" r="4" fill="#FFFFFF"/>
+  <circle cx="78" cy="49" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="49" r="4" fill="#FFFFFF"/>
+  <circle cx="100" cy="49" r="4" fill="#FFFFFF"/>
+  <circle cx="111" cy="49" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="60" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="71" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="82" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="93" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="104" r="4" fill="#FFFFFF"/>
+  <circle cx="89" cy="115" r="4" fill="#FFFFFF"/>
+  <text x="155" y="119" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="#FFFFFF" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
+  <text x="157" y="151" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="#FFFFFF" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="TSM dot matrix monogram symbol">
+  <title>TSM — Dot-Matrix Monogram — symbol</title>
+  <!-- 5x7 matrix T: pitch 20, dot 14 (70% dot / 30% gap), all content inside r=100 circle for avatar crops -->
+  <circle cx="60" cy="40" r="7" fill="#1E2328"/>
+  <circle cx="80" cy="40" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="40" r="7" fill="#1E2328"/>
+  <circle cx="120" cy="40" r="7" fill="#1E2328"/>
+  <circle cx="140" cy="40" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="60" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="80" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="100" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="120" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="140" r="7" fill="#1E2328"/>
+  <circle cx="100" cy="160" r="7" fill="#F5A800"/>
+</svg>

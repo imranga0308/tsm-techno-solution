@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="TSM Industrial Coding and Marking, droplet in flight stacked lockup">
+  <title>TSM — Droplet in Flight — stacked lockup</title>
+  <circle cx="140" cy="99" r="10" fill="#1E2328"/>
+  <circle cx="180" cy="99" r="10" fill="#1E2328"/>
+  <circle cx="220" cy="99" r="10" fill="#1E2328"/>
+  <circle cx="260" cy="71" r="12" fill="#F5A800"/>
+  <text x="200" y="201" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="#1E2328" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
+  <text x="200" y="239" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="#0F2438" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+</svg>

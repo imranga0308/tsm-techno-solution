@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TSM Techno — Logo Concepts &amp; Stress Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --graphite:#1E2328; --navy:#0F2438; --amber:#F5A800; --cyan:#00A3E0;
+    --paper:#FFFFFF; --bg:#EEF0F3; --line:#DDE1E6; --muted:#5A6570;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:'Archivo',Arial,sans-serif; background:var(--bg); color:var(--graphite); padding-bottom:80px; }
+
+  /* ---------- variant colour systems (inherited by inline <use> lockups) ---------- */
+  .lk        { color:var(--graphite); --sub:var(--navy);   --accent:var(--amber); display:block; }
+  .lk.rev    { color:#FFFFFF;         --sub:#C7CFD8;       --accent:var(--amber); }
+  .lk.mono-b { color:#000000;         --sub:#000000;       --accent:#000000; }
+  .lk.mono-w { color:#FFFFFF;         --sub:#FFFFFF;       --accent:#FFFFFF; }
+  .lk.flat   { color:var(--graphite); --sub:var(--graphite); --accent:var(--graphite); } /* one-colour graphite, e.g. on amber */
+
+  /* ---------- page chrome ---------- */
+  header.masthead{ background:var(--graphite); color:#fff; padding:56px 8vw 48px; }
+  header.masthead .kicker{ color:var(--amber); font-size:12px; letter-spacing:.35em; font-weight:700; text-transform:uppercase; }
+  header.masthead h1{ font-size:40px; font-weight:900; margin:14px 0 8px; letter-spacing:-.01em; }
+  header.masthead p{ color:#B8C2CC; font-size:15px; max-width:640px; line-height:1.55; }
+  .palette{ display:flex; gap:10px; margin-top:26px; flex-wrap:wrap; }
+  .swatch{ display:flex; align-items:center; gap:8px; background:#272D33; border:1px solid #343B42; border-radius:6px; padding:7px 12px 7px 8px; font-size:11px; letter-spacing:.06em; color:#C7CFD8; }
+  .swatch i{ width:18px; height:18px; border-radius:4px; display:inline-block; border:1px solid rgba(255,255,255,.18); }
+
+  section.concept{ padding:52px 8vw 8px; }
+  section.concept > .c-head{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:3px solid var(--graphite); padding-bottom:14px; margin-bottom:24px; }
+  .c-head .tag{ background:var(--amber); color:var(--graphite); font-weight:800; font-size:12px; letter-spacing:.12em; padding:4px 10px; border-radius:4px; }
+  .c-head h2{ font-size:26px; font-weight:900; }
+  .c-head p{ color:var(--muted); font-size:14px; }
+
+  .grid{ display:grid; gap:16px; }
+  .grid.lockups{ grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .card{ background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:26px 24px 18px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; min-height:190px; }
+  .card.dark{ background:var(--graphite); border-color:var(--graphite); }
+  .card .label{ margin-top:auto; font-size:10px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); align-self:flex-start; }
+  .card.dark .label{ color:#8A96A3; }
+  .card svg.lk{ width:100%; max-width:340px; height:auto; }
+  .card svg.lk.stacked{ max-width:190px; }
+
+  .testrow{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; margin-top:16px; }
+  .favline{ display:flex; align-items:flex-end; gap:28px; }
+  .favslot{ display:flex; flex-direction:column; align-items:center; gap:8px; font-size:10px; color:var(--muted); letter-spacing:.12em; }
+  .favslot .chip{ background:#fff; border:1px solid var(--line); border-radius:6px; display:flex; align-items:center; justify-content:center; padding:8px; }
+  .tab{ display:flex; align-items:center; gap:7px; background:#fff; border:1px solid var(--line); border-bottom:none; border-radius:9px 9px 0 0; padding:7px 14px; font-size:11px; color:var(--muted); box-shadow:0 -1px 0 rgba(0,0,0,.02); }
+  .avatars{ display:flex; gap:24px; align-items:center; }
+  .avatar{ width:80px; height:80px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; border:1px solid var(--line); background:#fff; }
+  .avatar.dark{ background:var(--graphite); border-color:var(--graphite); }
+  .avatar img, .avatar svg{ width:80px; height:80px; display:block; }
+
+  .mockups{ display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; margin-top:16px; }
+  .van{ background:var(--amber); border-radius:10px; padding:26px 28px; display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:120px; }
+  .van svg.lk{ width:240px; height:auto; flex:none; }
+  .van .strap{ text-align:right; font-weight:800; font-size:13px; letter-spacing:.14em; color:var(--graphite); line-height:1.8; text-transform:uppercase; }
+  .pdf{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px 28px; }
+  .pdf .pdf-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:20px; padding-bottom:16px; border-bottom:2px solid var(--graphite); }
+  .pdf svg.lk{ width:210px; height:auto; }
+  .pdf .q h3{ font-size:20px; font-weight:900; letter-spacing:.08em; }
+  .pdf .q p{ font-size:11px; color:var(--muted); margin-top:4px; }
+  .pdf .bar{ height:9px; background:#E7EAEE; border-radius:4px; margin-top:14px; }
+  .pdf .bar.short{ width:62%; }
+
+  .files{ padding:64px 8vw 0; }
+  .files h2{ font-size:20px; font-weight:900; border-bottom:3px solid var(--graphite); padding-bottom:12px; margin-bottom:22px; }
+  .files p.note{ font-size:13px; color:var(--muted); margin-bottom:18px; max-width:720px; line-height:1.5; }
+  .filegrid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:14px; }
+  .filegrid figure{ background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:10px; align-items:center; }
+  .filegrid figure.dark{ background:var(--graphite); }
+  .filegrid img{ width:100%; height:64px; object-fit:contain; }
+  .filegrid figcaption{ font-size:10px; color:var(--muted); letter-spacing:.04em; font-family:ui-monospace,Menlo,monospace; }
+  .filegrid figure.dark figcaption{ color:#8A96A3; }
+</style>
+</head>
+<body>
+
+<!-- ======================= shared lockup geometry (mirrors the SVG master files) ======================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Concept A: Droplet in Flight -->
+    <symbol id="a-h" viewBox="0 0 540 200">
+      <circle cx="44" cy="109" r="10" fill="currentColor"/>
+      <circle cx="84" cy="109" r="10" fill="currentColor"/>
+      <circle cx="124" cy="109" r="10" fill="currentColor"/>
+      <circle cx="164" cy="81" r="12" fill="var(--accent, currentColor)"/>
+      <text x="204" y="119" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="currentColor" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
+      <text x="206" y="151" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="var(--sub, currentColor)" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+    </symbol>
+    <symbol id="a-s" viewBox="0 0 400 300">
+      <circle cx="140" cy="99" r="10" fill="currentColor"/>
+      <circle cx="180" cy="99" r="10" fill="currentColor"/>
+      <circle cx="220" cy="99" r="10" fill="currentColor"/>
+      <circle cx="260" cy="71" r="12" fill="var(--accent, currentColor)"/>
+      <text x="200" y="201" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="currentColor" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
+      <text x="200" y="239" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="var(--sub, currentColor)" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+    </symbol>
+    <symbol id="a-m" viewBox="0 0 200 200">
+      <circle cx="27" cy="118" r="12" fill="currentColor"/>
+      <circle cx="75" cy="118" r="12" fill="currentColor"/>
+      <circle cx="123" cy="118" r="12" fill="currentColor"/>
+      <circle cx="171" cy="84" r="14" fill="var(--accent, currentColor)"/>
+    </symbol>
+
+    <!-- Concept B: Dot-Matrix Monogram -->
+    <symbol id="b-h" viewBox="0 0 520 200">
+      <circle cx="67" cy="49" r="4" fill="currentColor"/><circle cx="78" cy="49" r="4" fill="currentColor"/><circle cx="89" cy="49" r="4" fill="currentColor"/><circle cx="100" cy="49" r="4" fill="currentColor"/><circle cx="111" cy="49" r="4" fill="currentColor"/>
+      <circle cx="89" cy="60" r="4" fill="currentColor"/><circle cx="89" cy="71" r="4" fill="currentColor"/><circle cx="89" cy="82" r="4" fill="currentColor"/><circle cx="89" cy="93" r="4" fill="currentColor"/><circle cx="89" cy="104" r="4" fill="currentColor"/>
+      <circle cx="89" cy="115" r="4" fill="var(--accent, currentColor)"/>
+      <text x="155" y="119" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="currentColor" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
+      <text x="157" y="151" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="var(--sub, currentColor)" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+    </symbol>
+    <symbol id="b-s" viewBox="0 0 400 300">
+      <circle cx="176" cy="50" r="4" fill="currentColor"/><circle cx="188" cy="50" r="4" fill="currentColor"/><circle cx="200" cy="50" r="4" fill="currentColor"/><circle cx="212" cy="50" r="4" fill="currentColor"/><circle cx="224" cy="50" r="4" fill="currentColor"/>
+      <circle cx="200" cy="62" r="4" fill="currentColor"/><circle cx="200" cy="74" r="4" fill="currentColor"/><circle cx="200" cy="86" r="4" fill="currentColor"/><circle cx="200" cy="98" r="4" fill="currentColor"/><circle cx="200" cy="110" r="4" fill="currentColor"/>
+      <circle cx="200" cy="122" r="4" fill="var(--accent, currentColor)"/>
+      <text x="200" y="212" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="currentColor" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
+      <text x="200" y="250" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="var(--sub, currentColor)" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+    </symbol>
+    <symbol id="b-m" viewBox="0 0 200 200">
+      <circle cx="60" cy="40" r="7" fill="currentColor"/><circle cx="80" cy="40" r="7" fill="currentColor"/><circle cx="100" cy="40" r="7" fill="currentColor"/><circle cx="120" cy="40" r="7" fill="currentColor"/><circle cx="140" cy="40" r="7" fill="currentColor"/>
+      <circle cx="100" cy="60" r="7" fill="currentColor"/><circle cx="100" cy="80" r="7" fill="currentColor"/><circle cx="100" cy="100" r="7" fill="currentColor"/><circle cx="100" cy="120" r="7" fill="currentColor"/><circle cx="100" cy="140" r="7" fill="currentColor"/>
+      <circle cx="100" cy="160" r="7" fill="var(--accent, currentColor)"/>
+    </symbol>
+
+    <!-- Concept C: Uptime Mark -->
+    <symbol id="c-h" viewBox="0 0 640 200">
+      <text x="40" y="118" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="104" fill="currentColor" textLength="235" lengthAdjust="spacingAndGlyphs">TSM</text>
+      <rect x="257" y="116" width="18" height="36" fill="var(--accent, currentColor)"/>
+      <rect x="257" y="138" width="342" height="14" fill="var(--accent, currentColor)"/>
+      <text x="299" y="118" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="var(--sub, currentColor)" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+    </symbol>
+    <symbol id="c-s" viewBox="0 0 460 300">
+      <text x="230" y="166" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="120" fill="currentColor" textLength="272" lengthAdjust="spacingAndGlyphs">TSM</text>
+      <rect x="348" y="164" width="18" height="26" fill="var(--accent, currentColor)"/>
+      <rect x="94" y="176" width="272" height="14" fill="var(--accent, currentColor)"/>
+      <text x="230" y="220" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="13" letter-spacing="2.6" fill="var(--sub, currentColor)" textLength="278" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+    </symbol>
+    <symbol id="c-m" viewBox="0 0 200 200">
+      <rect x="48" y="48" width="104" height="26" fill="currentColor"/>
+      <rect x="87" y="48" width="26" height="78" fill="currentColor"/>
+      <rect x="56" y="140" width="88" height="14" fill="var(--accent, currentColor)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="masthead">
+  <div class="kicker">Brand Identity — Round 1</div>
+  <h1>TSM Techno · Logo Concepts</h1>
+  <p>Three directions for an industrial coding &amp; marking company. Every mark is tested one-colour first, then in colour, at favicon size, in a circular avatar crop, and in situ. Positioning: <strong style="color:#fff">keep the line coding</strong>.</p>
+  <div class="palette">
+    <span class="swatch"><i style="background:#1E2328"></i>Graphite #1E2328</span>
+    <span class="swatch"><i style="background:#0F2438"></i>Deep Navy #0F2438</span>
+    <span class="swatch"><i style="background:#F5A800"></i>Signal Amber #F5A800</span>
+    <span class="swatch"><i style="background:#00A3E0"></i>Process Cyan #00A3E0 (alt)</span>
+    <span class="swatch"><i style="background:#FFFFFF"></i>White #FFFFFF</span>
+  </div>
+</header>
+
+<!-- ================================================= CONCEPT A ================================================= -->
+<section class="concept">
+  <div class="c-head">
+    <span class="tag">CONCEPT A</span>
+    <h2>Droplet in Flight</h2>
+    <p>Ink droplets deflected mid-flight — the physics of CIJ printing reduced to four dots and one trajectory.</p>
+  </div>
+
+  <div class="grid lockups">
+    <div class="card"><svg class="lk" viewBox="0 0 540 200"><use href="#a-h"/></svg><span class="label">Colour · horizontal · white</span></div>
+    <div class="card"><svg class="lk stacked" viewBox="0 0 400 300"><use href="#a-s"/></svg><span class="label">Colour · stacked · white</span></div>
+    <div class="card dark"><svg class="lk rev" viewBox="0 0 540 200"><use href="#a-h"/></svg><span class="label">Reversed colour · graphite</span></div>
+    <div class="card dark"><svg class="lk rev stacked" viewBox="0 0 400 300"><use href="#a-s"/></svg><span class="label">Reversed colour · stacked · graphite</span></div>
+    <div class="card"><svg class="lk mono-b" viewBox="0 0 540 200"><use href="#a-h"/></svg><span class="label">One colour · pure black</span></div>
+    <div class="card dark"><svg class="lk mono-w" viewBox="0 0 540 200"><use href="#a-h"/></svg><span class="label">One colour · pure white</span></div>
+  </div>
+
+  <div class="testrow">
+    <div class="card">
+      <div class="favline">
+        <span class="favslot"><span class="chip"><img src="a-droplet-symbol.svg" width="64" height="64" alt=""></span>64px</span>
+        <span class="favslot"><span class="chip"><img src="a-droplet-symbol.svg" width="32" height="32" alt=""></span>32px</span>
+        <span class="favslot"><span class="chip"><img src="a-droplet-symbol.svg" width="16" height="16" alt=""></span>16px</span>
+        <span class="favslot"><span class="tab"><img src="a-droplet-symbol.svg" width="16" height="16" alt="">tsmtechno.com</span>browser tab</span>
+      </div>
+      <span class="label">Favicon simulation · actual size</span>
+    </div>
+    <div class="card">
+      <div class="avatars">
+        <span class="avatar"><img src="a-droplet-symbol.svg" alt="Droplet symbol in circular crop"></span>
+        <span class="avatar dark"><svg class="lk rev" viewBox="0 0 200 200"><use href="#a-m"/></svg></span>
+      </div>
+      <span class="label">Circular crop · WhatsApp avatar · 80px</span>
+    </div>
+  </div>
+
+  <div class="mockups">
+    <div class="van">
+      <svg class="lk flat" viewBox="0 0 540 200"><use href="#a-h"/></svg>
+      <div class="strap">Keep the line coding<br>24×7 breakdown support · Bengaluru</div>
+    </div>
+    <div class="pdf">
+      <div class="pdf-top">
+        <svg class="lk" viewBox="0 0 540 200"><use href="#a-h"/></svg>
+        <div class="q" style="text-align:right"><h3>QUOTATION</h3><p>Ref TSM/Q-2026/041 · Bengaluru</p></div>
+      </div>
+      <div class="bar"></div><div class="bar short"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================= CONCEPT B ================================================= -->
+<section class="concept">
+  <div class="c-head">
+    <span class="tag">CONCEPT B</span>
+    <h2>Dot-Matrix Monogram</h2>
+    <p>A 5×7 dot-matrix “T” — the letter printed exactly the way their customers’ machines print batch codes.</p>
+  </div>
+
+  <div class="grid lockups">
+    <div class="card"><svg class="lk" viewBox="0 0 520 200"><use href="#b-h"/></svg><span class="label">Colour · horizontal · white</span></div>
+    <div class="card"><svg class="lk stacked" viewBox="0 0 400 300"><use href="#b-s"/></svg><span class="label">Colour · stacked · white</span></div>
+    <div class="card dark"><svg class="lk rev" viewBox="0 0 520 200"><use href="#b-h"/></svg><span class="label">Reversed colour · graphite</span></div>
+    <div class="card dark"><svg class="lk rev stacked" viewBox="0 0 400 300"><use href="#b-s"/></svg><span class="label">Reversed colour · stacked · graphite</span></div>
+    <div class="card"><svg class="lk mono-b" viewBox="0 0 520 200"><use href="#b-h"/></svg><span class="label">One colour · pure black</span></div>
+    <div class="card dark"><svg class="lk mono-w" viewBox="0 0 520 200"><use href="#b-h"/></svg><span class="label">One colour · pure white</span></div>
+  </div>
+
+  <div class="testrow">
+    <div class="card">
+      <div class="favline">
+        <span class="favslot"><span class="chip"><img src="b-dotmatrix-symbol.svg" width="64" height="64" alt=""></span>64px</span>
+        <span class="favslot"><span class="chip"><img src="b-dotmatrix-symbol.svg" width="32" height="32" alt=""></span>32px</span>
+        <span class="favslot"><span class="chip"><img src="b-dotmatrix-symbol.svg" width="16" height="16" alt=""></span>16px</span>
+        <span class="favslot"><span class="tab"><img src="b-dotmatrix-symbol.svg" width="16" height="16" alt="">tsmtechno.com</span>browser tab</span>
+      </div>
+      <span class="label">Favicon simulation · actual size</span>
+    </div>
+    <div class="card">
+      <div class="avatars">
+        <span class="avatar"><img src="b-dotmatrix-symbol.svg" alt="Dot-matrix symbol in circular crop"></span>
+        <span class="avatar dark"><svg class="lk rev" viewBox="0 0 200 200"><use href="#b-m"/></svg></span>
+      </div>
+      <span class="label">Circular crop · WhatsApp avatar · 80px</span>
+    </div>
+  </div>
+
+  <div class="mockups">
+    <div class="van">
+      <svg class="lk flat" viewBox="0 0 520 200"><use href="#b-h"/></svg>
+      <div class="strap">Keep the line coding<br>24×7 breakdown support · Bengaluru</div>
+    </div>
+    <div class="pdf">
+      <div class="pdf-top">
+        <svg class="lk" viewBox="0 0 520 200"><use href="#b-h"/></svg>
+        <div class="q" style="text-align:right"><h3>QUOTATION</h3><p>Ref TSM/Q-2026/041 · Bengaluru</p></div>
+      </div>
+      <div class="bar"></div><div class="bar short"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================= CONCEPT C ================================================= -->
+<section class="concept">
+  <div class="c-head">
+    <span class="tag">CONCEPT C</span>
+    <h2>Uptime Mark</h2>
+    <p>Pure wordmark: the final stroke of the M drops into an unbroken line — the production line that never stops.</p>
+  </div>
+
+  <div class="grid lockups">
+    <div class="card"><svg class="lk" viewBox="0 0 640 200"><use href="#c-h"/></svg><span class="label">Colour · horizontal · white</span></div>
+    <div class="card"><svg class="lk stacked" viewBox="0 0 460 300"><use href="#c-s"/></svg><span class="label">Colour · stacked · white</span></div>
+    <div class="card dark"><svg class="lk rev" viewBox="0 0 640 200"><use href="#c-h"/></svg><span class="label">Reversed colour · graphite</span></div>
+    <div class="card dark"><svg class="lk rev stacked" viewBox="0 0 460 300"><use href="#c-s"/></svg><span class="label">Reversed colour · stacked · graphite</span></div>
+    <div class="card"><svg class="lk mono-b" viewBox="0 0 640 200"><use href="#c-h"/></svg><span class="label">One colour · pure black</span></div>
+    <div class="card dark"><svg class="lk mono-w" viewBox="0 0 640 200"><use href="#c-h"/></svg><span class="label">One colour · pure white</span></div>
+  </div>
+
+  <div class="testrow">
+    <div class="card">
+      <div class="favline">
+        <span class="favslot"><span class="chip"><img src="c-uptime-symbol.svg" width="64" height="64" alt=""></span>64px</span>
+        <span class="favslot"><span class="chip"><img src="c-uptime-symbol.svg" width="32" height="32" alt=""></span>32px</span>
+        <span class="favslot"><span class="chip"><img src="c-uptime-symbol.svg" width="16" height="16" alt=""></span>16px</span>
+        <span class="favslot"><span class="tab"><img src="c-uptime-symbol.svg" width="16" height="16" alt="">tsmtechno.com</span>browser tab</span>
+      </div>
+      <span class="label">Favicon simulation · actual size</span>
+    </div>
+    <div class="card">
+      <div class="avatars">
+        <span class="avatar"><img src="c-uptime-symbol.svg" alt="Uptime T symbol in circular crop"></span>
+        <span class="avatar dark"><svg class="lk rev" viewBox="0 0 200 200"><use href="#c-m"/></svg></span>
+      </div>
+      <span class="label">Circular crop · WhatsApp avatar · 80px</span>
+    </div>
+  </div>
+
+  <div class="mockups">
+    <div class="van">
+      <svg class="lk flat" viewBox="0 0 640 200"><use href="#c-h"/></svg>
+      <div class="strap">Keep the line coding<br>24×7 breakdown support · Bengaluru</div>
+    </div>
+    <div class="pdf">
+      <div class="pdf-top">
+        <svg class="lk" viewBox="0 0 640 200"><use href="#c-h"/></svg>
+        <div class="q" style="text-align:right"><h3>QUOTATION</h3><p>Ref TSM/Q-2026/041 · Bengaluru</p></div>
+      </div>
+      <div class="bar"></div><div class="bar short"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================= MASTER FILES ================================================= -->
+<section class="files">
+  <h2>Master SVG files (as shipped)</h2>
+  <p class="note">Rendered here straight from disk via <code>&lt;img&gt;</code>. Browsers do not load web fonts inside image-embedded SVGs, so wordmarks below fall back to Arial with identical geometry (widths are locked with <code>textLength</code>); final masters will have text outlined to paths.</p>
+  <div class="filegrid">
+    <figure><img src="a-droplet-horizontal.svg" alt=""><figcaption>a-droplet-horizontal.svg</figcaption></figure>
+    <figure><img src="a-droplet-stacked.svg" alt=""><figcaption>a-droplet-stacked.svg</figcaption></figure>
+    <figure><img src="a-droplet-symbol.svg" alt=""><figcaption>a-droplet-symbol.svg</figcaption></figure>
+    <figure><img src="a-droplet-mono-black.svg" alt=""><figcaption>a-droplet-mono-black.svg</figcaption></figure>
+    <figure class="dark"><img src="a-droplet-mono-white.svg" alt=""><figcaption>a-droplet-mono-white.svg</figcaption></figure>
+    <figure><img src="b-dotmatrix-horizontal.svg" alt=""><figcaption>b-dotmatrix-horizontal.svg</figcaption></figure>
+    <figure><img src="b-dotmatrix-stacked.svg" alt=""><figcaption>b-dotmatrix-stacked.svg</figcaption></figure>
+    <figure><img src="b-dotmatrix-symbol.svg" alt=""><figcaption>b-dotmatrix-symbol.svg</figcaption></figure>
+    <figure><img src="b-dotmatrix-mono-black.svg" alt=""><figcaption>b-dotmatrix-mono-black.svg</figcaption></figure>
+    <figure class="dark"><img src="b-dotmatrix-mono-white.svg" alt=""><figcaption>b-dotmatrix-mono-white.svg</figcaption></figure>
+    <figure><img src="c-uptime-horizontal.svg" alt=""><figcaption>c-uptime-horizontal.svg</figcaption></figure>
+    <figure><img src="c-uptime-stacked.svg" alt=""><figcaption>c-uptime-stacked.svg</figcaption></figure>
+    <figure><img src="c-uptime-symbol.svg" alt=""><figcaption>c-uptime-symbol.svg</figcaption></figure>
+    <figure><img src="c-uptime-mono-black.svg" alt=""><figcaption>c-uptime-mono-black.svg</figcaption></figure>
+    <figure class="dark"><img src="c-uptime-mono-white.svg" alt=""><figcaption>c-uptime-mono-white.svg</figcaption></figure>
+  </div>
+</section>
+
+</body>
+</html>

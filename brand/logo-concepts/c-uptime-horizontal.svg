@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="TSM Industrial Coding and Marking, uptime wordmark">
+  <title>TSM — Uptime Mark — horizontal lockup</title>
+  <!-- Final stroke of the M drops through the baseline into an unbroken line running beneath the descriptor -->
+  <text x="40" y="118" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="104" fill="#1E2328" textLength="235" lengthAdjust="spacingAndGlyphs">TSM</text>
+  <rect x="257" y="116" width="18" height="36" fill="#F5A800"/>
+  <rect x="257" y="138" width="342" height="14" fill="#F5A800"/>
+  <text x="299" y="118" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="#0F2438" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+</svg>

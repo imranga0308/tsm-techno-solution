@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="TSM droplet in flight symbol">
+  <title>TSM — Droplet in Flight — symbol</title>
+  <!-- d=24, centre spacing 2d, deflected dot raised 34 (1.42d), all content inside r=100 circle for avatar crops -->
+  <circle cx="27" cy="118" r="12" fill="#1E2328"/>
+  <circle cx="75" cy="118" r="12" fill="#1E2328"/>
+  <circle cx="123" cy="118" r="12" fill="#1E2328"/>
+  <circle cx="171" cy="84" r="14" fill="#F5A800"/>
+</svg>
