@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/index.php", "destination": "/", "permanent": true },
+    { "source": "/services.php", "destination": "/service.html", "permanent": true },
+    { "source": "/about.php", "destination": "/about.html", "permanent": true },
+    { "source": "/contact.php", "destination": "/contact.html", "permanent": true }
+  ],
+  "cleanUrls": false,
+  "trailingSlash": false
+}
