@@ -92,8 +92,8 @@ Each card on `resources.html` is a stub. To publish an article: copy any inner p
 
 ## Brand quick reference
 
-- Colors: trust blue `#0B3C7A` (primary), deep blue `#082C5A` (footer/CTA band only), saffron `#F5A800` (CTAs & accents), sky tint `#EEF4FB` (alternating sections), green `#1B873F` (availability signals only), WhatsApp green `#25D366` (WhatsApp buttons only), white/off-white backgrounds.
+- Colors (aligned to the TSM Techno Solutions logo): navy `#0C2340` (primary), deep navy `#08182F` (footer/CTA band only), azure `#1E9BE0` (CTAs & accents), sky tint `#EEF4FB` (alternating sections), green `#16A34A` (availability signals only), WhatsApp green `#25D366` (WhatsApp buttons only), white/off-white backgrounds. Hex values sampled from the logo — centralized as tokens in `css/style.css` `:root`; replace with the designer's exact codes if a brand sheet exists.
 - Fonts: Archivo (headings/buttons, 600–900) + Inter (body, 400–700), both Google Fonts. System fallback is built into the CSS.
-- Logo: Concept A "Droplet in Flight" — masters in `assets/`, source in `../brand/logo-concepts/`.
+- Logo: TSM Techno Solutions — dot-matrix + wordmark. Web masters in `assets/`: `logo-horizontal.png` (header), `logo-reversed.png` (dark footer), `logo-full.png` (with tagline), `og-image.png` (1200×630 social); dot-matrix favicon in `logo-symbol.svg`. Source artwork (`TSM logo.png`, `TSM with tag line.jpeg`) kept in the repo root.
 - Voice: plant-floor direct. No "solutions for all your needs", no "elevate your brand". Buttons always say what the visitor gets.
 - Legal: never claim OEM partnership. Approved phrasing: "experience across leading CIJ/TIJ platforms", "compatible consumables from an independent supplier".

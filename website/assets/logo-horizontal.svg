@@ -1,10 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" role="img" aria-label="TSM Industrial Coding and Marking, droplet in flight lockup">
-  <title>TSM — Droplet in Flight — horizontal lockup</title>
-  <!-- Droplet trajectory: dot diameter d=20, centre spacing 2d, final dot deflected 1.4d up -->
-  <circle cx="44" cy="109" r="10" fill="#0B3C7A"/>
-  <circle cx="84" cy="109" r="10" fill="#0B3C7A"/>
-  <circle cx="124" cy="109" r="10" fill="#0B3C7A"/>
-  <circle cx="164" cy="81" r="12" fill="#F5A800"/>
-  <text x="204" y="119" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="#0B3C7A" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
-  <text x="206" y="151" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="#46586B" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 116" role="img" aria-label="TSM Techno Solutions">
+  <title>TSM Techno Solutions — horizontal lockup</title>
+  <!-- Dot-matrix: azure (left) fading to navy (right) -->
+  <circle cx="12" cy="10" r="5" fill="#1E9BE0"/><circle cx="12" cy="27" r="5" fill="#1E9BE0"/><circle cx="12" cy="44" r="5" fill="#1E9BE0"/><circle cx="12" cy="61" r="5" fill="#1E9BE0"/><circle cx="12" cy="78" r="5" fill="#1E9BE0"/>
+  <circle cx="29" cy="10" r="5" fill="#1E9BE0"/><circle cx="29" cy="27" r="5" fill="#1E9BE0"/><circle cx="29" cy="44" r="5" fill="#1E9BE0"/><circle cx="29" cy="61" r="5" fill="#1E9BE0"/><circle cx="29" cy="78" r="5" fill="#1E9BE0"/>
+  <circle cx="46" cy="10" r="5" fill="#1573B8"/><circle cx="46" cy="27" r="5" fill="#1573B8"/><circle cx="46" cy="44" r="5" fill="#1573B8"/><circle cx="46" cy="61" r="5" fill="#1573B8"/><circle cx="46" cy="78" r="5" fill="#1573B8"/>
+  <circle cx="63" cy="10" r="5" fill="#0C2340"/><circle cx="63" cy="27" r="5" fill="#0C2340"/><circle cx="63" cy="44" r="5" fill="#0C2340"/><circle cx="63" cy="61" r="5" fill="#0C2340"/><circle cx="63" cy="78" r="5" fill="#0C2340"/>
+  <circle cx="80" cy="10" r="5" fill="#0C2340"/><circle cx="80" cy="27" r="5" fill="#0C2340"/><circle cx="80" cy="44" r="5" fill="#0C2340"/><circle cx="80" cy="61" r="5" fill="#0C2340"/><circle cx="80" cy="78" r="5" fill="#0C2340"/>
+  <!-- Forward-motion ribbon accent -->
+  <polygon points="248,28 298,9 312,9 262,28" fill="#1E9BE0"/>
+  <text x="100" y="80" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="84" fill="#0C2340" textLength="205" lengthAdjust="spacingAndGlyphs">TSM</text>
+  <text x="202" y="104" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="16" letter-spacing="1" fill="#0C2340" textLength="205" lengthAdjust="spacingAndGlyphs">TECHNO SOLUTIONS</text>
 </svg>

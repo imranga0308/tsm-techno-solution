@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" role="img" aria-label="TSM Industrial Coding and Marking, droplet in flight lockup, reversed white and amber for dark backgrounds">
-  <title>TSM  Droplet in Flight  horizontal lockup, reversed (white + amber on dark)</title>
-  <circle cx="44" cy="109" r="10" fill="#FFFFFF"/>
-  <circle cx="84" cy="109" r="10" fill="#FFFFFF"/>
-  <circle cx="124" cy="109" r="10" fill="#FFFFFF"/>
-  <circle cx="164" cy="81" r="12" fill="#F5A800"/>
-  <text x="204" y="119" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="96" fill="#FFFFFF" textLength="220" lengthAdjust="spacingAndGlyphs">TSM</text>
-  <text x="206" y="151" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="2.8" fill="#9FB2C2" textLength="300" lengthAdjust="spacingAndGlyphs">INDUSTRIAL CODING &amp; MARKING</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 116" role="img" aria-label="TSM Techno Solutions">
+  <title>TSM Techno Solutions — reversed lockup (for dark backgrounds)</title>
+  <!-- Dot-matrix: azure (left) fading to white (right) -->
+  <circle cx="12" cy="10" r="5" fill="#23A6E8"/><circle cx="12" cy="27" r="5" fill="#23A6E8"/><circle cx="12" cy="44" r="5" fill="#23A6E8"/><circle cx="12" cy="61" r="5" fill="#23A6E8"/><circle cx="12" cy="78" r="5" fill="#23A6E8"/>
+  <circle cx="29" cy="10" r="5" fill="#23A6E8"/><circle cx="29" cy="27" r="5" fill="#23A6E8"/><circle cx="29" cy="44" r="5" fill="#23A6E8"/><circle cx="29" cy="61" r="5" fill="#23A6E8"/><circle cx="29" cy="78" r="5" fill="#23A6E8"/>
+  <circle cx="46" cy="10" r="5" fill="#1E9BE0"/><circle cx="46" cy="27" r="5" fill="#1E9BE0"/><circle cx="46" cy="44" r="5" fill="#1E9BE0"/><circle cx="46" cy="61" r="5" fill="#1E9BE0"/><circle cx="46" cy="78" r="5" fill="#1E9BE0"/>
+  <circle cx="63" cy="10" r="5" fill="#FFFFFF"/><circle cx="63" cy="27" r="5" fill="#FFFFFF"/><circle cx="63" cy="44" r="5" fill="#FFFFFF"/><circle cx="63" cy="61" r="5" fill="#FFFFFF"/><circle cx="63" cy="78" r="5" fill="#FFFFFF"/>
+  <circle cx="80" cy="10" r="5" fill="#FFFFFF"/><circle cx="80" cy="27" r="5" fill="#FFFFFF"/><circle cx="80" cy="44" r="5" fill="#FFFFFF"/><circle cx="80" cy="61" r="5" fill="#FFFFFF"/><circle cx="80" cy="78" r="5" fill="#FFFFFF"/>
+  <polygon points="248,28 298,9 312,9 262,28" fill="#23A6E8"/>
+  <text x="100" y="80" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="84" fill="#FFFFFF" textLength="205" lengthAdjust="spacingAndGlyphs">TSM</text>
+  <text x="202" y="104" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="16" letter-spacing="1" fill="#C8D9EC" textLength="205" lengthAdjust="spacingAndGlyphs">TECHNO SOLUTIONS</text>
 </svg>
